@@ -33,6 +33,9 @@
             ggml
             cmake
             pkg-config
+            protobuf
+            protoc-gen-go
+            protoc-gen-go-grpc
           ];
 
           shellHook = ''

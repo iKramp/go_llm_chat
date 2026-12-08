@@ -1,7 +1,7 @@
 
 .PHONY: all setup build run clean
 
-all: setup build
+all: setup build build_proto
 
 setup:
 	git submodule update --init --recursive
@@ -16,6 +16,10 @@ build:
 	go build -o bin/gateway ./cmd/gateway && \
 	go build -o bin/inference_server ./cmd/inference_server && \
 	go build -o bin/storage ./cmd/storage
+
+build_proto:
+	export PATH=$$PATH:$(shell go env GOPATH)/bin && \
+	go generate ./internal/messaging
 
 run: build
 	./bin/client
