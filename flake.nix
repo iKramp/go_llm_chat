@@ -1,5 +1,5 @@
 {
-  description = "Go dev flake";
+  description = "Go llamacpp flake";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
@@ -29,6 +29,10 @@
             bear
             go
             gopls
+            llama-cpp
+            ggml
+            cmake
+            pkg-config
           ];
 
           shellHook = ''
