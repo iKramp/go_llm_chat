@@ -1,2 +1,3 @@
 models/
 *.pb.go
+bin/
