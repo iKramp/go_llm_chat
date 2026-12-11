@@ -21,4 +21,4 @@ go build -o bin/storage ./cmd/storage
 
 run with ./bin/client or `go run ./cmd/client`
 
-//test
+Gateway runs at 50051
