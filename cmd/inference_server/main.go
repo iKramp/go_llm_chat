@@ -24,6 +24,22 @@ type server struct {
 	pb.ChatServiceServer
 }
 
+func (s *server) Connect(req *pb.ConnectRequest, stream pb.ChatService_ConnectServer) error {
+	panic("Connect not implemented")
+}
+
+func (s *server) GetHistory(ctx context.Context, req *pb.GetHistoryRequest) (*pb.GetHistoryResponse, error) {
+	panic("GetHistory not implemented")
+}
+
+func (s *server) SendMessage(ctx context.Context, req *pb.SendMessageRequest) (*pb.SendMessageResponse, error) {
+	panic("SendMessage not implemented")
+}
+
+func (s *server) ResetConversation(ctx context.Context, req *pb.ResetConversationRequest) (*pb.Empty, error) {
+	panic("ResetConversation not implemented")
+}
+
 func handleGatewayConnection(address string) {
 	conn, err := grpc.NewClient(
         "localhost:50051",
